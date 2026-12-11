@@ -70,7 +70,7 @@ final class Api implements AutoCloseable {
 
   /**
    * A client for the account's settings as they are now (the server fills in the secret fields at
-   * each call, so a key changed in the secrets store is seen at once).
+   * each call, so a key changed in the server's encrypted secrets file is seen at once).
    *
    * @throws NodeError in words if there is no such service, no key, or an address that will not do
    */

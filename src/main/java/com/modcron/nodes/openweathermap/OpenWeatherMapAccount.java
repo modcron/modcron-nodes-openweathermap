@@ -24,8 +24,8 @@ public record OpenWeatherMapAccount(
             kind = FieldKind.SECRET,
             required = true,
             help =
-                "The key from your OpenWeatherMap account (API keys page). Kept in the secrets"
-                    + " store; never shown again, never written to a log line, an error or a"
+                "The key from your OpenWeatherMap account (API keys page). Kept in the server's encrypted"
+                    + " secrets file; never shown again, never written to a log line, an error or a"
                     + " Modcron message. A new key can take a couple of hours to start working:"
                     + " until then OpenWeatherMap answers 401. A new key is used from the next"
                     + " call on, with no reset. One Call 3.0 needs its own subscription (the"

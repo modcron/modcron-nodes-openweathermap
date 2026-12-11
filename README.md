@@ -16,7 +16,7 @@ Get an API key from your OpenWeatherMap account (the *API keys* page). Under Ser
 
 | Field | Meaning |
 |---|---|
-| API key | A secret field: kept in the secrets store, never shown again, never written to a log line, an error or a Modcron message. A new key can take a couple of hours to start working (OpenWeatherMap answers 401 until then). A new key is used from the next call on, with no reset. |
+| API key | A secret field: kept in the server's encrypted secrets file, never shown again, never written to a log line, an error or a Modcron message. A new key can take a couple of hours to start working (OpenWeatherMap answers 401 until then). A new key is used from the next call on, with no reset. |
 | API server | `https://api.openweathermap.org` unless calls go through a gateway of your own |
 
 ## The node: OpenWeatherMap (`openweathermap`)
