@@ -119,7 +119,7 @@ public final class TwoAtTheLimit {
               Burst.class,
               Large.class,
               Words.class)) {
-        System.out.println("Working memory: " + (server.workBytes() >> 20) + " MiB");
+        System.out.println("Working memory: " + (server.workBytes() >> 20) + " MB");
         server.service("owm", new OpenWeatherMapAccount(FakeOwm.KEY, fake.base()));
         Map<String, Object> cfg =
             Map.of("account", "owm", "city", "{{payload.city}}", "source", "free endpoints only");
