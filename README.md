@@ -78,7 +78,7 @@ OpenWeatherMap's free plan allows 60 calls a minute and updates the weather abou
 
 ## How it is built
 
-On the [plugin kit](https://github.com/modcron/modcron-plugin-kit) (Apache-2.0) for its HTTP calls and tests, **shaded into the jar and relocated** to `com.modcron.nodes.openweathermap.kit`. No other library is bundled: the Node API and Jackson come from the server. The jar records the Node API it was built for in `META-INF/modcron/node-api-version`. `mvn verify` builds and tests it, including a limit test at a 128 MB heap.
+On the [plugin kit](https://github.com/modcron/modcron-plugin-kit) (Apache-2.0) for its HTTP calls and tests, **shaded into the jar and relocated** to `com.modcron.nodes.openweathermap.kit`. No other library is bundled: the Node API and Jackson come from the server. The jar records the Node API it was built for in `META-INF/modcron/node-api-version`. `mvn verify` builds and tests it, including a limit test at a 512 MB heap.
 
 **Build:** needs Java 26 or newer and Maven, the Modcron Node API and the plugin kit in the local Maven repository, and the Modcron engine and test harness for the tests (see the plugin kit's README).
 
