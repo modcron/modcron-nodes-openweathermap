@@ -32,7 +32,7 @@ class WeatherTest {
 
   static final String LONDON_MSG = "{\"city\":\"London,GB\",\"keep\":1}";
 
-  // ---------------------------------------------------------------- current weather, free endpoints
+  // current weather, free endpoints
 
   @Test
   void currentWeatherByCityNameFromTheFreeEndpoints() {
@@ -119,7 +119,7 @@ class WeatherTest {
     }
   }
 
-  // ---------------------------------------------------------------- forecast, free endpoints
+  // forecast, free endpoints
 
   @Test
   void theFreeForecastIsEveryThreeHoursAndAsLongAsAsked() {
@@ -173,7 +173,7 @@ class WeatherTest {
     }
   }
 
-  // ---------------------------------------------------------------- One Call 3.0
+  // One Call 3.0
 
   @Test
   void whereTheKeyAllowsItOneCallIsUsedWithACityNameGeocodedFirst() {
@@ -288,7 +288,7 @@ class WeatherTest {
     }
   }
 
-  // ---------------------------------------------------------------- errors in words
+  // errors in words
 
   @Test
   void whatOpenWeatherMapRefusesGoesToTheErrorOutputInItsWords() {
@@ -411,7 +411,7 @@ class WeatherTest {
     }
   }
 
-  // ---------------------------------------------------------------- simulate
+  // simulate
 
   @Test
   void simulatedItAsksOnceAndKeepsNothing() {

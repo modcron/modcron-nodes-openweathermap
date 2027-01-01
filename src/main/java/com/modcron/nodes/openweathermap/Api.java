@@ -131,7 +131,7 @@ final class Api implements AutoCloseable {
     return http.scrub(text);
   }
 
-  // ---------------------------------------------------------------- One Call refusals
+  // One Call refusals
 
   /** Whether this key was refused by One Call lately (so it is not asked again for a while). */
   boolean oneCallRefused(Instant now) {
@@ -152,7 +152,7 @@ final class Api implements AutoCloseable {
     ONE_CALL_REFUSED.clear();
   }
 
-  // ---------------------------------------------------------------- calls
+  // calls
 
   /** What a call gave: OpenWeatherMap's answer, when it was fetched, and whether from the cache. */
   record Got(JsonNode json, Instant at, boolean cached) {}
@@ -262,7 +262,7 @@ final class Api implements AutoCloseable {
     }
   }
 
-  // ---------------------------------------------------------------- the client's life
+  // the client's life
 
   /** The node's one client, replaced when the account's settings change. */
   static final class Holder {

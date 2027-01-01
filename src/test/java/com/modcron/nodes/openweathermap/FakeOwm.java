@@ -64,7 +64,7 @@ final class FakeOwm implements AutoCloseable {
     return new OpenWeatherMapAccount(KEY, base());
   }
 
-  // ---------------------------------------------------------------- errors
+  // errors
 
   static Answer error(int status, Object cod, String message) {
     ObjectNode o = F.objectNode();
@@ -108,7 +108,7 @@ final class FakeOwm implements AutoCloseable {
     return KEY.equals(s.q("appid"));
   }
 
-  // ---------------------------------------------------------------- the answers
+  // the answers
 
   /** The place a request names: q (name, optionally ,CC), id, or the nearest to lat and lon. */
   City find(Seen s) {
@@ -312,7 +312,7 @@ final class FakeOwm implements AutoCloseable {
     return Answer.json(a.toString());
   }
 
-  // ---------------------------------------------------------------- reading what was asked
+  // reading what was asked
 
   List<Seen> calls(String path) {
     return fake.seen("GET", path);
@@ -331,7 +331,7 @@ final class FakeOwm implements AutoCloseable {
     fake.close();
   }
 
-  // ---------------------------------------------------------------- harness
+  // harness
 
   /** A harness for the weather node with the account service "owm". */
   NodeHarness.Builder node(Map<String, ?> config) {

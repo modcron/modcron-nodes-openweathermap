@@ -209,7 +209,7 @@ class CachingTest {
     }
   }
 
-  // ---------------------------------------------------------------- the cache's bounds
+  // the cache's bounds
 
   @Test
   void theCacheHoldsAtMostItsEntriesAndItsCharactersTheOldestGoFirst() throws Exception {

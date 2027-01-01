@@ -251,7 +251,7 @@ public class Weather implements ProcessNode<Weather.Config> {
     return Outputs.to("out", Support.write(in, c.resultPath(), result));
   }
 
-  // ---------------------------------------------------------------- the request
+  // the request
 
   /** The place, as the node's fields and the Modcron message give it. */
   record Place(String kind, String name, String id, String lat, String lon) {
@@ -381,7 +381,7 @@ public class Weather implements ProcessNode<Weather.Config> {
     }
   }
 
-  // ---------------------------------------------------------------- one run
+  // one run
 
   /** One request made: One Call where allowed, else the free endpoints. */
   private static final class Run {
@@ -447,7 +447,7 @@ public class Weather implements ProcessNode<Weather.Config> {
       return g.json();
     }
 
-    // -------------------------------------------------------------- One Call 3.0
+    // One Call 3.0
 
     /** The result from One Call, or null when the key is refused there and the free endpoints may be used. */
     private ObjectNode oneCall() throws NodeError {
@@ -582,7 +582,7 @@ public class Weather implements ProcessNode<Weather.Config> {
       return out;
     }
 
-    // -------------------------------------------------------------- the free endpoints
+    // the free endpoints
 
     private ObjectNode free() throws NodeError {
       ObjectNode out = Support.F.objectNode();
@@ -615,7 +615,7 @@ public class Weather implements ProcessNode<Weather.Config> {
     }
   }
 
-  // ---------------------------------------------------------------- validation
+  // validation
 
   @Override
   public List<Problem> validate(Config c, DraftView draft) {

@@ -70,7 +70,7 @@ final class Shape {
     return 0;
   }
 
-  // ---------------------------------------------------------------- the free endpoints
+  // the free endpoints
 
   /** One moment of /data/2.5/weather or one entry of /data/2.5/forecast's list. */
   static ObjectNode freeItem(JsonNode n, boolean current) {
@@ -137,7 +137,7 @@ final class Shape {
     return a;
   }
 
-  // ---------------------------------------------------------------- One Call 3.0
+  // One Call 3.0
 
   static ObjectNode oneCallItem(JsonNode n, boolean current) {
     ObjectNode o = Support.F.objectNode();
