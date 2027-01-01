@@ -18,7 +18,7 @@ import java.util.Map;
 import tools.jackson.databind.node.ObjectNode;
 
 /**
- * The limit test's work, run by {@link LimitTest} in a JVM of its own at 128 MB, the smallest
+ * The limit test's work, run by {@link LimitTest} in a JVM of its own at 128 MB, a small
  * server: in a real engine with working memory sized as a server sizes it ({@link SmallServer}),
  * two at once: a burst of 1,000 requests for 1,000 different places (each answer is kept in the
  * cache until it is full, then the oldest go), and requests whose answers are just under and over
